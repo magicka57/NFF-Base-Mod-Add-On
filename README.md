@@ -51,5 +51,5 @@ Your save remembers the higher limit, so follow this order:
 
 ## Credits
 
-- **Netherworks**, for Nether's Follower Framework and permission to make this add-on.
+- **Netherworks**, for Nether's Follower Framework and permission to make this add-on for private use (only shared on Nexus if allowed).
 - Code written with the help of AI (Claude).
